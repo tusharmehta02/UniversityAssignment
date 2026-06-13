@@ -1,0 +1,12 @@
+package com.tushar.universityassignment.data.remote.dto
+
+import com.google.gson.annotations.SerializedName
+
+data class UniversityDto(
+    @SerializedName("name") val name: String? = null,
+    @SerializedName("country") val country: String? = null,
+    @SerializedName("alpha_two_code") val alphaTwoCode: String? = null,
+    @SerializedName("state-province") val stateProvince: String? = null,
+    @SerializedName("domains") val domains: List<String>? = null,
+    @SerializedName("web_pages") val webPages: List<String>? = null
+)
