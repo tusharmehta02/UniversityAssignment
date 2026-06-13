@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="toolbar_dark">#FF212121</color>
+    <string name="action_refresh">Refresh</string>
+    <string name="details_title">Details</string>
+    <string name="label_country">Country</string>
+    <string name="label_domains">Domains</string>
+    <string name="label_state_province">State / Province</string>
+    <string name="label_websites">Websites</string>
+    <string name="not_available">Not available</string>
+    <style name="Theme.UniversityAssignment.Details" parent="Theme.AppCompat.Light.NoActionBar"/>
+</resources>

@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color toolbar_dark
+id btnRefresh
+id labelCountry
+id labelDomains
+id labelStateProvince
+id labelWebsites
+id scrollContent
+id toolbar
+id tvCountry
+id tvDomains
+id tvName
+id tvStateProvince
+id tvWebPages
+layout activity_details
+string action_refresh
+string details_title
+string label_country
+string label_domains
+string label_state_province
+string label_websites
+string not_available
+style Theme.UniversityAssignment.Details

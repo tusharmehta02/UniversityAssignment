@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.abhi.universityassignment.feature.listing.ListingViewModel

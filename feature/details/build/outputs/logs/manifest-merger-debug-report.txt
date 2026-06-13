@@ -1,0 +1,28 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:1:1-11:12
+INJECTED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:1:1-11:12
+	package
+		INJECTED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:1:11-69
+application
+ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:3:5-9:19
+activity#com.abhi.universityassignment.feature.details.DetailsActivity
+ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:4:9-8:73
+	android:label
+		ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:7:13-50
+	android:exported
+		ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:6:13-37
+	android:theme
+		ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:8:13-70
+	android:name
+		ADDED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml:5:13-44
+uses-sdk
+INJECTED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml
+INJECTED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/vinay/AndroidStudioProjects/UniversityAssignment/feature/details/src/main/AndroidManifest.xml

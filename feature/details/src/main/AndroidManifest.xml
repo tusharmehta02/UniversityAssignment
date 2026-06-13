@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <activity
+            android:name=".DetailsActivity"
+            android:exported="false"
+            android:label="@string/details_title"
+            android:theme="@style/Theme.UniversityAssignment.Details" />
+    </application>
+
+</manifest>
